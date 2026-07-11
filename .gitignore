@@ -32,3 +32,6 @@ terraform.rc
 
 # NOTE: .terraform.lock.hcl is intentionally NOT ignored.
 # It pins provider versions + hashes for reproducible builds.
+
+greeting.txt
+info.txt
